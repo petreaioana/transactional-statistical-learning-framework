@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "privacy_mode": "strict",
+  "items_rows": 139396,
+  "baskets_rows": 31157,
+  "products": 710,
+  "sensitive_product_labels_redacted": 353,
+  "reviewed_english_labels": 16,
+  "machine_translation_review_required": 0,
+  "translation_pending_or_redacted": 694,
+  "exact_original_product_labels_leaked": [],
+  "transaction_date_published": false,
+  "transaction_time_published": false,
+  "prices_and_values_published": true,
+  "files": {
+    "data/public/items_public_safe.csv": "05918197e410205c9023bfcf4880b3ecd3770069ebca9c2321d436447d5dadfb",
+    "data/public/baskets_public_safe.csv": "de5bb23a2ebc63c12da7b95e2511259618b4fc0e3914838fabebeb79ee20c647",
+    "data/public/product_dictionary_public.csv": "8509adb52bce492f6776a924599389903d595dc6d1d7a8eecda82fa5a7b163c3"
+  },
+  "private_review_file": "local/private_review/product_translation_and_privacy_review_PRIVATE.csv",
+  "warning": "Machine translation is only a candidate. Romanian menu abbreviations, brands, local dishes and event labels require human review before the English labels are used in the manuscript."
+}

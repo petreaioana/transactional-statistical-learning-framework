@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "Please cite this repository release and, when available, the associated article."
+title: "Sparse Longitudinal Transaction Statistical Learning: Reproducibility Repository"
+type: software
+version: 1.0.0
+date-released: "2026-08-31"
+
+authors:
+  - family-names: "Cristescu"
+    given-names: "Marian Pompiliu"
+    orcid: "https://orcid.org/0000-0003-3638-4379"
+  - family-names: "Petrea"
+    given-names: "Ioana"
+    orcid: "https://orcid.org/0009-0009-3600-7857"
+
+url: "https://github.com/petreaioana/transactional-statistical-learning-framework"
+repository-code: "https://github.com/petreaioana/transactional-statistical-learning-framework"
+license: MIT
+
+keywords:
+  - statistical learning
+  - big data analytics
+  - association-rule mining
+  - sparse longitudinal data
+  - multiple testing
+  - temporal validation
+  - Shannon entropy
+  - Negative Binomial regression
+  - Gamma regression
+  - reproducible analytics
+
+abstract: >-
+  Publication-safe reproducibility package for the manuscript
+  "A Reproducible Statistical-Learning Framework for Sparse Longitudinal
+  Transaction Data: Multiplicity-Screened Association Rules, Temporal
+  Validation, and Generalized Linear Models". The repository contains
+  anonymized derived basket- and item-level datasets, analytical code,
+  association-rule outputs, robustness and temporal-validation results,
+  manuscript figure assets, software-environment specifications, and
+  quality-assurance materials.
+
+preferred-citation:
+  type: article
+  title: "A Reproducible Statistical-Learning Framework for Sparse Longitudinal Transaction Data: Multiplicity-Screened Association Rules, Temporal Validation, and Generalized Linear Models"
+  authors:
+    - family-names: "Cristescu"
+      given-names: "Marian Pompiliu"
+      orcid: "https://orcid.org/0000-0003-3638-4379"
+    - family-names: "Petrea"
+      given-names: "Ioana"
+      orcid: "https://orcid.org/0009-0009-3600-7857"
+  journal: "Mathematics"
+  year: 2026

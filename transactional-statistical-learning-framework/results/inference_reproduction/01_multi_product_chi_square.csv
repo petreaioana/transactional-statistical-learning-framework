@@ -1,0 +1,3 @@
+outcome,grouping,n,chi_square,df,p_value,cramers_v
+multi_product_basket,weekday,31157,263.75502973773087,6,4.7013285234914526e-54,0.09200735755714899
+multi_product_basket,service_interval,31157,908.3879927883195,4,2.536589426997258e-195,0.1707488845926584

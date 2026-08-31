@@ -1,0 +1,4 @@
+scenario,scale_factor,effective_baskets,distinct_products,observed_unordered_pairs,runtime_seconds,peak_python_tracemalloc_mb,note
+fixed_catalog_volume_replication,1,31157,710,25731,0.24,,Manuscript-reported endpoint from recorded reference run; runtime is environment-dependent.
+fixed_catalog_volume_replication,10,311570,710,25731,3.79,,Manuscript-reported endpoint from recorded reference run; runtime is environment-dependent.
+disjoint_catalog_replication,10,311570,7100,257310,4.23,35.7,Manuscript-reported 10x endpoint from recorded reference run; runtime and memory are environment-dependent.
